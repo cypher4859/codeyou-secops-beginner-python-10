@@ -20,7 +20,6 @@ Your team has been asked to:
 This assignment models how real security teams operationalize vulnerability data.
 
 ---
-Reference: You can find docs on how to get and setup the values used from Trello in [the trello docs of this repo](./docs/trello_setting_up_api_access.md). You WILL need to setup an account for Trello for this assignment.
 
 ## 🎯 Learning Objectives
 
@@ -32,6 +31,12 @@ By completing this assignment, you will:
 * Integrate with a third-party REST API (Trello)
 * Generate structured remediation tickets
 * Simulate a real vulnerability management workflow
+
+---
+
+# Pre-requisites!
+You can find docs on how to get and setup the values used from Trello in [the trello docs of this repo](./docs/trello_setting_up_api_access.md). You WILL need to setup an account for Trello for this assignment.
+
 
 ---
 
